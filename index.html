@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Freeze - Experience the Intensity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="mainContainer">
+        <div class="icon">⏰</div>
+        <h1>Time Freeze</h1>
+        <p class="subtitle">Set your time and experience the intensity</p>
+        
+        <div class="timer-display">
+            <div class="time-numbers" id="displayTime">00:05:00</div>
+            
+            <div class="time-inputs">
+                <div class="time-input-group">
+                    <label>Hours</label>
+                    <input type="number" class="time-input" id="hours" value="0" min="0" max="23">
+                </div>
+                <div class="time-input-group">
+                    <label>Minutes</label>
+                    <input type="number" class="time-input" id="minutes" value="5" min="0" max="59">
+                </div>
+            </div>
+        </div>
+        
+        <div class="buttons" id="buttonContainer">
+            <button class="btn btn-start" id="startBtn">
+                ▶ Start
+            </button>
+            <button class="btn btn-reset" id="resetBtn">
+                ↻ Reset
+            </button>
+        </div>
+    </div>
+
+    <div class="frozen-overlay" id="frozenOverlay"></div>
+    <div class="frozen-message" id="frozenMessage">
+        <div class="frozen-timer" id="frozenTimer">05:00</div>
+        <p>Time is frozen! You cannot escape until the timer reaches zero.</p>
+    </div>
+
+    <div class="notification-messages" id="notificationContainer"></div>
+
+    <audio id="backgroundAudio" loop>
+        <source src="1.mp3">
+    </audio>
+    <script src="script.js">    </script>
+</body>
+</html>
